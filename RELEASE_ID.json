@@ -1,0 +1,12 @@
+{
+  "project": "vMAR.LSS.UDTMT",
+  "milestone": "LSS-H06",
+  "software_version": "0.1.0-h06",
+  "status": "local-candidate",
+  "language": "C23",
+  "dependencies": ["vMAR.LSS H02", "vMAR.LSS.ES H03", "vMAR.LSS.Lexico H04", "vMAR.LSS.PLN H05"],
+  "dependency_commit_shas": null,
+  "macos_acceptance": "pending",
+  "r_acceptance": "pending",
+  "relational_parity": "partial"
+}

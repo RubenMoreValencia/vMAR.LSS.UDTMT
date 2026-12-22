@@ -1,0 +1,5 @@
+{
+  "project": "vMAR.LSS.UDTMT",
+  "module": "udtmt",
+  "target": "lss_udtmt_cli"
+}
