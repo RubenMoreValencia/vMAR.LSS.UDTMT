@@ -1,12 +1,10 @@
 {
   "project": "vMAR.LSS.UDTMT",
-  "milestone": "LSS-H06",
-  "software_version": "0.1.0-h06",
-  "status": "local-candidate",
-  "language": "C23",
-  "dependencies": ["vMAR.LSS H02", "vMAR.LSS.ES H03", "vMAR.LSS.Lexico H04", "vMAR.LSS.PLN H05"],
-  "dependency_commit_shas": null,
-  "macos_acceptance": "pending",
-  "r_acceptance": "pending",
-  "relational_parity": "partial"
+  "milestone": "LSS-H21",
+  "version": "0.2.0-h21-candidate",
+  "state": "candidate-local-validation",
+  "approved_milestones": "H13-H20",
+  "formal_acceptance": "pending-owner",
+  "publication": "owner-managed",
+  "previous_release": "docs/RELEASE_PRE_H21.json"
 }

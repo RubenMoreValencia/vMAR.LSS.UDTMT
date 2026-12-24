@@ -1,3 +1,5 @@
+> **Continuidad H21** · Consulta [el expediente de cierre](docs/CIERRE_H21.md). H20 aprobado por el investigador. H21 pendiente de aceptación local.
+
 # vMAR.LSS.UDTMT
 
 [Español](README.md) · [English](README.en.md)
@@ -41,3 +43,7 @@ Desde la raíz, ejecuta los ejemplos con PYTHONPATH=python para habilitar las im
 ## Validación y publicación
 
 Consulta RELEASE_ID.json para el estado histórico y docs/VALIDACION_PUBLICACION.md para las comprobaciones actuales. Conserva los contratos y referencias R. Publica el contenido de esta carpeta como raíz del repositorio. Los commits y la publicación corresponden al propietario.
+
+## H16 — Memoria entre documentos
+
+La API `vmar_lss_udtmt/memoria.h` conserva revisiones, evidencia y desacuerdos textuales. Admite observaciones H15 mediante un adaptador. Consulte [alcance H16](docs/ALCANCE_H16.md) para los límites y la política de revisión.

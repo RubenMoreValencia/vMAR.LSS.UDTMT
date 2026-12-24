@@ -1,0 +1,17 @@
+{
+  "project": "vMAR.LSS.UDTMT",
+  "milestone": "LSS-H16",
+  "software_version": "0.2.0-h16-candidate",
+  "baseline": "LSS-H06 + PLN H15",
+  "language": "C23",
+  "status": "initial-candidate",
+  "validation": {
+    "gcc_direct_contracts": "passed",
+    "native_h15_memory_pipeline": "passed",
+    "sanitizers": "passed-leak-detection-disabled",
+    "cmake_ctest": "pending-local",
+    "r": "pending-local",
+    "independent_corpus": "pending"
+  },
+  "publication": "owner-managed"
+}
